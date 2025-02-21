@@ -1,5 +1,3 @@
-# Welcome to the SimpleCalculatorApp wiki!
-
 # Source Control for Simple Calculator App
 
 ## Type of Source Control Used
